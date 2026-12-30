@@ -1,0 +1,9 @@
+{
+  "appId": "com.footballleague3d.game",
+  "appName": "Football League 3D",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https",
+    "cleartext": false
+  }
+}

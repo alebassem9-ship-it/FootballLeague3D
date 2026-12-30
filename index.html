@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+    <meta name="theme-color" content="#07131d" />
+    <meta name="description" content="An offline-ready 3D mobile soccer game." />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <title>Football League 3D</title>
+  </head>
+  <body>
+    <div id="game"></div>
+    <div id="interface">
+      <header id="scorebug" class="hidden">
+        <div class="team-score"><span class="team-mark home-mark">H</span><b>HOM</b><strong id="home-score">0</strong></div>
+        <div class="match-time"><span id="clock">00:00</span><small>FRIENDLY</small></div>
+        <div class="team-score away-score"><strong id="away-score">0</strong><b>AWY</b><span class="team-mark away-mark">A</span></div>
+      </header>
+      <div id="toast" aria-live="polite"></div>
+      <div id="menu" class="menu">
+        <div class="brand"><span class="brand-ball">⚽</span><div><strong>FOOTBALL<br/>LEAGUE <em>3D</em></strong><small>THE BEAUTIFUL GAME</small></div></div>
+        <div class="menu-card">
+          <div class="eyebrow">SEASON 2027 · MATCHDAY</div>
+          <h1>Make your<br/><span>moment.</span></h1>
+          <p>Take your team to the pitch. Every match is yours to win.</p>
+          <button id="quick-match" class="primary-button">KICK OFF <span>→</span></button>
+          <div class="menu-grid">
+            <button data-panel="cup">CHAMPIONS CUP <b>✦</b></button>
+            <button data-panel="squad">SQUAD &amp; FORMATION <b>◈</b></button>
+            <button data-panel="kit">KIT CUSTOMIZER <b>◉</b></button>
+            <button data-panel="settings">SETTINGS <b>⚙</b></button>
+          </div>
+          <div id="menu-panel"></div>
+          <div class="menu-foot"><span>● OFFLINE READY</span><span>BUILD 1.0</span></div>
+        </div>
+        <div class="menu-decoration">90<small>MINUTES</small></div>
+      </div>
+      <div id="match-hud" class="hidden">
+        <div class="hud-top">
+          <button id="pause" class="hud-icon" aria-label="Pause">Ⅱ</button>
+          <div class="hud-status"><span class="live-dot"></span> LIVE MATCH</div>
+        </div>
+        <div id="radar"><canvas id="radar-canvas" width="180" height="105"></canvas></div>
+        <div id="stamina"><span>STAMINA</span><div><i id="stamina-fill"></i></div></div>
+        <div id="joystick-zone"><div id="joystick-base"><div id="joystick-knob"></div></div></div>
+        <div id="action-buttons">
+          <button class="action-button secondary" data-action="switch">SWITCH</button>
+          <button class="action-button secondary" data-action="tackle">TACKLE</button>
+          <button class="action-button secondary" data-action="through">THROUGH</button>
+          <button class="action-button secondary" data-action="pass">PASS</button>
+          <button class="action-button sprint" data-action="sprint">SPRINT</button>
+          <button class="action-button shoot" data-action="shoot">SHOOT</button>
+        </div>
+      </div>
+      <div id="pause-screen" class="menu hidden">
+        <div class="menu-card pause-card"><div class="eyebrow">MATCH PAUSED</div><h1>Take a <span>breather.</span></h1><button id="resume" class="primary-button">RESUME MATCH <span>→</span></button><button id="main-menu" class="plain-button">RETURN TO MENU</button></div>
+      </div>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
